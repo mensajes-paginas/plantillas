@@ -164,6 +164,30 @@
       "nombre": "Escuela",
       "panel": "escuela/panel.html",
       "cliente": "escuela/cliente.html"
+    },
+    {
+      "id": "mandaditos",
+      "nombre": "Mandaditos",
+      "panel": "mandaditos/panel.html",
+      "cliente": "mandaditos/cliente.html"
+    },
+    {
+      "id": "tarjeta-presentacion",
+      "nombre": "Tarjeta de presentación",
+      "panel": "tarjeta-presentacion/panel.html",
+      "cliente": "tarjeta-presentacion/cliente.html"
+    },
+    {
+      "id": "restaurante",
+      "nombre": "Restaurante",
+      "panel": "restaurante/panel.html",
+      "cliente": "restaurante/cliente.html"
+    },
+    {
+      "id": "ferreteria",
+      "nombre": "Ferretería",
+      "panel": "ferreteria/panel.html",
+      "cliente": "ferreteria/cliente.html"
     }
   ]
 }
