@@ -188,6 +188,36 @@
       "nombre": "Ferretería",
       "panel": "ferreteria/panel.html",
       "cliente": "ferreteria/cliente.html"
+    },
+    {
+      "id": "bufete",
+      "nombre": "Bufete",
+      "panel": "bufete/panel.html",
+      "cliente": "bufete/cliente.html"
+    },
+    {
+      "id": "constructora",
+      "nombre": "Constructora",
+      "panel": "constructora/panel.html",
+      "cliente": "constructora/cliente.html"
+    },
+    {
+      "id": "medico-comunidad",
+      "nombre": "Médico de comunidad",
+      "panel": "medico-comunidad/panel.html",
+      "cliente": "medico-comunidad/cliente.html"
+    },
+    {
+      "id": "triple-giro",
+      "nombre": "Triple giro: farmacia, abarrotería y perfumería",
+      "panel": "triple-giro/panel.html",
+      "cliente": "triple-giro/cliente.html"
+    },
+    {
+      "id": "estudiantes-medicina",
+      "nombre": "Estudiantes de medicina",
+      "panel": "estudiantes-medicina/panel.html",
+      "cliente": "estudiantes-medicina/cliente.html"
     }
   ]
 }
