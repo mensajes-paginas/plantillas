@@ -92,6 +92,42 @@
       "nombre": "Lavandería",
       "panel": "lavanderia/panel.html",
       "cliente": "lavanderia/cliente.html"
+    },
+    {
+      "id": "fonda",
+      "nombre": "Fonda",
+      "panel": "fonda/panel.html",
+      "cliente": "fonda/cliente.html"
+    },
+    {
+      "id": "taller-mecanico",
+      "nombre": "Taller mecánico",
+      "panel": "taller-mecanico/panel.html",
+      "cliente": "taller-mecanico/cliente.html"
+    },
+    {
+      "id": "optica",
+      "nombre": "Óptica",
+      "panel": "optica/panel.html",
+      "cliente": "optica/cliente.html"
+    },
+    {
+      "id": "gimnasio",
+      "nombre": "Gimnasio",
+      "panel": "gimnasio/panel.html",
+      "cliente": "gimnasio/cliente.html"
+    },
+    {
+      "id": "estetica-barberia",
+      "nombre": "Estética y barbería",
+      "panel": "estetica-barberia/panel.html",
+      "cliente": "estetica-barberia/cliente.html"
+    },
+    {
+      "id": "despacho-contable",
+      "nombre": "Despacho contable",
+      "panel": "despacho-contable/panel.html",
+      "cliente": "despacho-contable/cliente.html"
     }
   ]
 }
