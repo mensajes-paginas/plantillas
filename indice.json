@@ -128,6 +128,42 @@
       "nombre": "Despacho contable",
       "panel": "despacho-contable/panel.html",
       "cliente": "despacho-contable/cliente.html"
+    },
+    {
+      "id": "gestoria",
+      "nombre": "Gestoría",
+      "panel": "gestoria/panel.html",
+      "cliente": "gestoria/cliente.html"
+    },
+    {
+      "id": "veterinaria",
+      "nombre": "Veterinaria",
+      "panel": "veterinaria/panel.html",
+      "cliente": "veterinaria/cliente.html"
+    },
+    {
+      "id": "consultorio-farmacia",
+      "nombre": "Consultorio con farmacia",
+      "panel": "consultorio-farmacia/panel.html",
+      "cliente": "consultorio-farmacia/cliente.html"
+    },
+    {
+      "id": "laboratorio",
+      "nombre": "Laboratorio",
+      "panel": "laboratorio/panel.html",
+      "cliente": "laboratorio/cliente.html"
+    },
+    {
+      "id": "seguridad",
+      "nombre": "Seguridad privada",
+      "panel": "seguridad/panel.html",
+      "cliente": "seguridad/cliente.html"
+    },
+    {
+      "id": "escuela",
+      "nombre": "Escuela",
+      "panel": "escuela/panel.html",
+      "cliente": "escuela/cliente.html"
     }
   ]
 }
