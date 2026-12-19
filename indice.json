@@ -218,6 +218,18 @@
       "nombre": "Estudiantes de medicina",
       "panel": "estudiantes-medicina/panel.html",
       "cliente": "estudiantes-medicina/cliente.html"
+    },
+    {
+      "id": "pemex-tramitologo",
+      "nombre": "Pemex: tramitólogo",
+      "panel": "pemex-tramitologo/panel.html",
+      "cliente": "pemex-tramitologo/cliente.html"
+    },
+    {
+      "id": "pemex-seguridad-sspa",
+      "nombre": "Pemex: seguridad SSPA",
+      "panel": "pemex-seguridad-sspa/panel.html",
+      "cliente": "pemex-seguridad-sspa/cliente.html"
     }
   ]
 }
