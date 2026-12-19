@@ -1,0 +1,61 @@
+{
+  "esquema": 1,
+  "actualizado": "2026-12-19",
+  "base": "https://mensajes-paginas.github.io/plantillas/",
+  "plantillas": [
+    {
+      "id": "abarrotes",
+      "nombre": "Abarrotes",
+      "panel": "abarrotes/panel.html",
+      "cliente": "abarrotes/cliente.html"
+    },
+    {
+      "id": "cafeteria",
+      "nombre": "Cafetería",
+      "panel": "cafeteria/panel.html",
+      "cliente": "cafeteria/cliente.html"
+    },
+    {
+      "id": "catalogo",
+      "nombre": "Catálogo",
+      "panel": "catalogo/panel.html",
+      "cliente": "catalogo/cliente.html"
+    },
+    {
+      "id": "consultorio",
+      "nombre": "Consultorio",
+      "panel": "consultorio/panel.html",
+      "cliente": "consultorio/cliente.html"
+    },
+    {
+      "id": "farmacia",
+      "nombre": "Farmacia",
+      "panel": "farmacia/panel.html",
+      "cliente": "farmacia/cliente.html"
+    },
+    {
+      "id": "cotizador",
+      "nombre": "Cotizador",
+      "panel": "cotizador/panel.html",
+      "cliente": "cotizador/cliente.html"
+    },
+    {
+      "id": "dentista",
+      "nombre": "Dentista",
+      "panel": "dentista/panel.html",
+      "cliente": "dentista/cliente.html"
+    },
+    {
+      "id": "distribuidora",
+      "nombre": "Distribuidora",
+      "panel": "distribuidora/panel.html",
+      "cliente": "distribuidora/cliente.html"
+    },
+    {
+      "id": "escuela-manejo",
+      "nombre": "Escuela de manejo",
+      "panel": "escuela-manejo/panel.html",
+      "cliente": "escuela-manejo/cliente.html"
+    }
+  ]
+}
