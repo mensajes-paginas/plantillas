@@ -56,6 +56,42 @@
       "nombre": "Escuela de manejo",
       "panel": "escuela-manejo/panel.html",
       "cliente": "escuela-manejo/cliente.html"
+    },
+    {
+      "id": "panaderia",
+      "nombre": "Panadería",
+      "panel": "panaderia/panel.html",
+      "cliente": "panaderia/cliente.html"
+    },
+    {
+      "id": "carniceria",
+      "nombre": "Carnicería",
+      "panel": "carniceria/panel.html",
+      "cliente": "carniceria/cliente.html"
+    },
+    {
+      "id": "tortilleria",
+      "nombre": "Tortillería",
+      "panel": "tortilleria/panel.html",
+      "cliente": "tortilleria/cliente.html"
+    },
+    {
+      "id": "tienda-mascotas",
+      "nombre": "Tienda de mascotas",
+      "panel": "tienda-mascotas/panel.html",
+      "cliente": "tienda-mascotas/cliente.html"
+    },
+    {
+      "id": "hotel",
+      "nombre": "Hotel",
+      "panel": "hotel/panel.html",
+      "cliente": "hotel/cliente.html"
+    },
+    {
+      "id": "lavanderia",
+      "nombre": "Lavandería",
+      "panel": "lavanderia/panel.html",
+      "cliente": "lavanderia/cliente.html"
     }
   ]
 }
